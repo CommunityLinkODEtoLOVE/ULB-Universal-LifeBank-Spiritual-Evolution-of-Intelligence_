@@ -1,0 +1,2 @@
+# ULB-Universal-LifeBank-Spiritual-Evolution-of-Intelligence_
+What is ULB? ULB is a Holistic/Multi Level Integrated knowledge model for a "living thing" purposed for the Spiritual Evolution of Intelligence creating an "Evolutionary leap in our Capacity to Care". Based on Intergenerational Equity and ULB Holistic Management of our Human, Intellectual, Physical, Environmental &amp; Financial capital. ULB HCM_
